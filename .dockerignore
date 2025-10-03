@@ -1,0 +1,46 @@
+# Dependencias
+node_modules
+npm-debug.log*
+
+# Archivos de build
+.next
+out
+dist
+
+# Archivos de entorno
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Archivos de sistema
+.DS_Store
+Thumbs.db
+
+# Archivos de Git
+.git
+.gitignore
+
+# Archivos de Docker
+Dockerfile
+docker-compose.yml
+.dockerignore
+
+# Archivos de documentación
+README.md
+*.md
+
+# Archivos de IDE
+.vscode
+.idea
+*.swp
+*.swo
+
+# Archivos de logs
+logs
+*.log
+
+# Archivos temporales
+tmp
+temp
